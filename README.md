@@ -73,4 +73,4 @@ Initial implementation results:
 - Further area and timing optimization
 - Extended verification with randomized testbenches
 
-[View Project Report]()
+[View Project Report](report_uart_fifo.pdf)
